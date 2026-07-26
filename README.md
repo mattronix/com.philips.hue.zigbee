@@ -4,6 +4,11 @@ Philips Hue support without Bridge for Homey
 
 ## Release notes:
 
+### v.2.1.1
+Added support for:
+
+- New version of Bulb E27 White and Color Ambiance BT (LCA010)
+
 ### v.2.1.0
 Updated NPM Modules Homey-Zigbeedriver and Zigbee-Clusters
 
