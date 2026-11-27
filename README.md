@@ -4,6 +4,11 @@ Philips Hue support without Bridge for Homey
 
 ## Release notes:
 
+### v.2.1.2
+Added support for:
+
+- Bulb E27 White and Color Ambiance A67 1600lm BT (LCA012)
+
 ### v.2.1.1
 Added support for:
 
